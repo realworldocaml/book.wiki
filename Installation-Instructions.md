@@ -295,6 +295,10 @@ the following lines.
 #require "core.syntax"
 ```
 
+For `utop` only you could get away with just the last two lines, but
+you need the whole thing if you want the traditional `ocaml` toplevel
+to work too.
+
 Note that `opam` will have already added some lines to the file.
 Also, notice that `#` is used to mark a toplevel directive, not a
 comment.
