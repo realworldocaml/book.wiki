@@ -54,16 +54,18 @@ Another popular package manager on Mac OS X is
 $ sudo port install opam
 ```
 
-## Debian and Ubuntu Linux
+## Ubuntu Linux
 
-Debian and Ubuntu both have a PPA (Personal Package Archive) that you
-can use for installin OPAM.
+Ubuntu has have a PPA (Personal Package Archive) that you can use for installing OPAM as a binary package.
 
 ```shell
 $ add-apt-repository ppa:avsm/ppa
 $ apt-get update
 $ apt-get install curl build-essential m4 ocaml opam
 ```
+## Debian Linux
+
+Debian's OCaml packages aren't yet at 4.01.0, and so you will need to compile it from sources.  If you are using the `unstable` (`sid`) stream, then OPAM will be available.  On Wheezy, you need to compile OPAM from source (see the instructions below).
 
 ## Arch Linux
 
