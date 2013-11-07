@@ -357,7 +357,6 @@ snippet to your `.emacs` file.
 
 ;; -- opam and utop setup --------------------------------
 ;; Setup environment variables using opam
-;;(setq z-z (shell-command-to-string "opam config env --sexp"))
 (defun opam-vars ()
   (let* ((x (shell-command-to-string "opam config env"))
 	 (x (split-string x "\n"))
@@ -369,7 +368,6 @@ snippet to your `.emacs` file.
     x))
 (dolist (var (opam-vars))
   (setenv (car var) (substring (cadr var) 1 -1)))
-
 ;; The following simpler alternative works as of opam 1.1
 ;; (dolist
 ;;    (var (car (read-from-string
