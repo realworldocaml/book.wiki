@@ -322,6 +322,10 @@ interactive examples in the book.
 
 ## Emacs
 
+These instructions have been tested on emacs 24.2 and should work for
+that version and newer.  There are some reports of problems with
+earlier emacsen.
+
 `tuareg` is the most commonly used mode for editing OCaml code in
 emacs.  You can download it
 [here](https://forge.ocamlcore.org/projects/tuareg/).  You should
