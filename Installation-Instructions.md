@@ -331,7 +331,7 @@ directory.
 Once you've done that, you can add the following rather lengthy
 snippet to your `.emacs` file.
 
-```elisp
+```scheme
 ;; -- Tuareg mode -----------------------------------------
 ;; Add Tuareg to your search path
 (add-to-list
