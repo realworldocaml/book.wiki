@@ -260,7 +260,7 @@ that you might as well install now.
 ```shell
 $ opam install \
    async yojson core_extended core_bench \
-   cohttp url async_graphics cryptokit menhir
+   cohttp async_graphics cryptokit menhir
 ```
 
 If some of the above don't work, don't worry too much.  Most of them
