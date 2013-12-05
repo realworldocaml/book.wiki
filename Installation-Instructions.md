@@ -290,11 +290,11 @@ your `ocamlinit` to load Core every time you start `utop`, by adding
 the following lines.
 
 ```ocaml
-#use "topfind"
-#thread
-#camlp4o
-#require "core.top"
-#require "core.syntax"
+#use "topfind";;
+#thread;;
+#camlp4o;;
+#require "core.top";;
+#require "core.syntax";;
 ```
 
 For `utop` only you could get away with just the last two lines, but
