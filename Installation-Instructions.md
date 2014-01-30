@@ -336,6 +336,9 @@ Once you've done that, you can add the following rather lengthy
 snippet to your `.emacs` file.
 
 ```scheme
+;; -- common-lisp compatibility if not added earlier in your .emacs
+(require 'cl)
+
 ;; -- Tuareg mode -----------------------------------------
 ;; Add Tuareg to your search path
 (add-to-list
