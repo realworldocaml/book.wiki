@@ -83,7 +83,7 @@ $ sudo pacman -S base-devel
 $ wget https://aur.archlinux.org/packages/op/opam/opam.tar.gz
 $ tar -xvf opam.tar.gz && cd opam
 $ makepkg
-$ sudo pacman -U opam-<version>.tar.gz
+$ sudo pacman -U opam-<version>.pkg.tar.xz
 ```
 
 ## Building from source
