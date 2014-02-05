@@ -46,6 +46,7 @@ You can then install OPAM using brew.
 ```shell
 $ brew install opam
 ```
+(NB: If you're using Mountain Lion or lower, you may need to use ` brew install opam --without-aspcud`, instead)
 
 Another popular package manager on Mac OS X is
 [MacPorts](http://macports.org), which also has an OPAM package.
