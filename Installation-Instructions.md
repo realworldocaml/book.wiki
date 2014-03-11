@@ -442,7 +442,7 @@ $ opam install merlin
 And then you need to add support for your editor.  The following
 snippet should work with emacs.
 
-```elisp
+```scheme
 ;; -- merlin setup ---------------------------------------
 
 (require 'merlin)
@@ -513,7 +513,7 @@ also need to get the `ocp-indent.el`, which you can find
 If you put this somewhere in your home directory, you can load it with
 the following command.
 
-```elisp
+```scheme
 (load-file (expand-file-name "~/path/to/ocp-indent/ocp-indent.el"))
 ```
 
