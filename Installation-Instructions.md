@@ -12,9 +12,8 @@ At the highest level, here's what you need to do:
   toplevel with command history, tab completion, and defaults that are
   tuned to work with the examples in Real World OCaml,
 - Set up your editing environment.
-- Optionally install [merlin](https://github.com/def-lkb/merlin), a
-  tool for providing IDE-like functionality like auto-completion, as
-  well as [ocp-indent](https://github.com/OCamlPro/ocp-indent), a
+- Optionally install [merlin], a tool for providing IDE-like
+  functionality like auto-completion, as well as [ocp-indent], a
   source code indenter.  Both work with emacs and vim, and can be
   adapted to other editors.
 
@@ -439,14 +438,24 @@ You can install merlin with OPAM:
 $ opam install merlin
 ```
 
-And then you need to add support for your editor.  The following
-snippet should work with emacs.
+Then you will need to add configuration for your editor. The following
+examples assume Merlin has been installed through OPAM as above.
+
+#### Emacs
+
+A summary follows -- for more complete information, see [Merlin's
+Emacs documentation][merlin-emacs].
 
 ```scheme
 ;; -- merlin setup ---------------------------------------
 
+(setq opam-share (substring (shell-command-to-string "opam config var share") 0 -1))
+(add-to-list 'load-path (concat opam-share "/emacs/site-lisp"))
 (require 'merlin)
+
+;; Enable Merlin for ML buffers
 (add-hook 'tuareg-mode-hook 'merlin-mode)
+
 ;; So you can do it on a mac, where `C-<up>` and `C-<down>` are used
 ;; by spaces.
 (define-key merlin-mode-map
@@ -472,11 +481,58 @@ Here are some of the more useful key commands that merlin provides:
 - `C-c C-l`: to go to the definition of the value under your cursor.
 - `C-c r`: to restart merlin if it gets confused
 
-In order to make merlin work properly, you need to tell it a bit about
-the build environment you're working with.  This is done by creating a
-`.merlin` file.  If you're building applications based on Core and
-Async using the `corebuild` script (which is built on top of
-`ocamlbuild`), then the following is a good starting point.
+#### Vim
+
+A summary follows -- for more complete information, see [Merlin's Vim
+documentation][merlin-vim] and `:h merlin.txt` after installing.
+
+```vim
+" Your vimrc
+filetype plugin indent on
+syntax enable
+
+" Vim needs to be built with Python scripting support, and must be
+" able to find Merlin's executable on PATH.
+if executable('ocamlmerlin') && has('python')
+  let s:ocamlmerlin = substitute(system('opam config var share'), '\n$', '', '''') . "/ocamlmerlin"
+  execute "set rtp+=".s:ocamlmerlin."/vim"
+  execute "set rtp+=".s:ocamlmerlin."/vimbufsync"
+endif
+```
+
+As a one-time step after installation, index the documentation in
+Vim's help system:
+
+```vim
+:execute "helptags " . substitute(system('opam config var share'), '\n$', '', '''') . "/ocamlmerlin/vim/doc"
+```
+
+Some highlights of the functionality this enables:
+
+- Autocompletion with Vim's omnicomplete system: `<C-x><C-o>`
+- Quick type checking with keybindings -- the defaults use
+  `LocalLeader`, which is normally backslash (`\`) by default:
+    - `\t`: type of expression under the cursor (also works with a
+      visual selection).
+    - `\n` / `\p`: expand/contract the expression(s) to type check.
+- `:Locate [identifier]`: go to the definition of given identifier or
+  the one under the cursor.
+- `:Reload`: if Merlin gets confused following build changes like new
+  packages.
+- `:GotoDotMerlin`: edit the `.merlin` project configuration (see
+  below).
+
+The plugin can integrate with some other popular Vim plugins such as
+Syntastic and neocomplcache -- see `:help merlin.txt` for pointers.
+
+#### Tell Merlin about your project layout
+
+Regardless of which editor you use, you need to tell Merlin a bit
+about the build environment you're working with in order for it to
+work properly.  This is done by creating a `.merlin` file.  If you're
+building applications based on Core and Async using the `corebuild`
+script (which is built on top of `ocamlbuild`), then the following is
+a good starting point.
 
 ```
 S .
@@ -487,11 +543,7 @@ PKG core_extended
 EXT nonrec
 ```
 
-There is more detailed information on all of this at the [merlin
-homepage](https://github.com/def-lkb/merlin).
-
-Instructions for VIM can be found
-[here](https://github.com/def-lkb/merlin#setting-up-vim)
+See the Merlin README for complete details of the file format.
 
 ### ocp-indent
 
@@ -507,17 +559,29 @@ You can install it with `opam`:
 $ opam install ocp-indent
 ```
 
-In `emacs`, to get it to replace the indentation done by tuareg You
-also need to get the `ocp-indent.el`, which you can find
-[here](https://github.com/OCamlPro/ocp-indent/blob/master/tools/ocp-indent.el).
-If you put this somewhere in your home directory, you can load it with
-the following command.
+#### Emacs
+
+After installing through OPAM, simply load the file as follows to
+override tuareg-mode's indentation:
 
 ```scheme
-(load-file (expand-file-name "~/path/to/ocp-indent/ocp-indent.el"))
+(setq opam-share (substring (shell-command-to-string "opam config var share") 0 -1))
+(load-file (concat opam-share "/typerex/ocp-indent/ocp-indent.el"))
 ```
 
-For VIM, you need the following [VIM config
-file](https://github.com/OCamlPro/ocp-indent/blob/master/tools/ocp-indent.vim).
+#### Vim
 
+After installing through OPAM, simply add this `autocmd` to your Vim
+configuration:
+
+```vim
+" Your vimrc
+autocmd FileType ocaml source substitute(system('opam config var share'), '\n$', '', '''') . "/typerex/ocp-indent/ocp-indent.vim"
+```
+
+
+[merlin]: https://github.com/the-lambda-church/merlin
+[merlin-emacs]: https://github.com/the-lambda-church/merlin/wiki/emacs-from-scratch
+[merlin-vim]: https://github.com/the-lambda-church/merlin/wiki/vim-from-scratch
+[ocp-indent]: https://github.com/OCamlPro/ocp-indent
 
