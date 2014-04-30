@@ -404,9 +404,11 @@ evaluate a single expression.
 There are more detailed instructions at the [utop
 homepage](https://github.com/diml/utop#integration-with-emacs).
 
-### Using Emacs packages
+### Using Emacs24 packages
 
-A simplified OCaml setup using [MELPA](http://melpa.milkbox.net/#/) packages.
+As an alternative to the setup above, here is a simplified OCaml setup using [MELPA](http://melpa.milkbox.net/#/) packages.
+
+Add to `.emacs.d/init.el`
 
 ```scheme
 (require 'package)
@@ -415,6 +417,8 @@ A simplified OCaml setup using [MELPA](http://melpa.milkbox.net/#/) packages.
 ```
 
 Now do `M-x package-install` and install `tuareg`, `utop` and `merlin`.
+
+Then add the rest of the configuration to `.emacs.d/init.el`
 
 ```scheme
 (add-hook 'tuareg-mode-hook 'tuareg-imenu-set-imenu)
