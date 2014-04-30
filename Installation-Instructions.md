@@ -63,6 +63,15 @@ $ add-apt-repository ppa:avsm/ppa
 $ apt-get update
 $ apt-get install curl build-essential m4 ocaml opam
 ```
+
+### Ubuntu 14.04 
+
+14.04 comes with recent versions of ocaml and opam. No PPA needed.
+
+```shell
+$ apt-get install curl build-essential m4 zlib1g-dev libssl-dev ocaml ocaml-native-compilers opam
+```
+
 ## Debian Linux
 
 Debian's OCaml packages aren't yet at 4.01.0, and so you will need to compile it from sources.  If you are using the `unstable` (`sid`) stream, then OPAM will be available.  On Wheezy, you need to compile OPAM from source (see the instructions below).
@@ -584,4 +593,3 @@ autocmd FileType ocaml source substitute(system('opam config var share'), '\n$',
 [merlin-emacs]: https://github.com/the-lambda-church/merlin/wiki/emacs-from-scratch
 [merlin-vim]: https://github.com/the-lambda-church/merlin/wiki/vim-from-scratch
 [ocp-indent]: https://github.com/OCamlPro/ocp-indent
-
