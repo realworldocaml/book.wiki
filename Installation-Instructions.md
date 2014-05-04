@@ -280,7 +280,7 @@ library it depends on.  That is expected to be resolved soon.)
 
 Note that if you've installed `utop` and can't launch it from the
 shell, make sure you've run ```eval `opam config env` ``` in this
-shell shell.  In general, you should just get this set up as part of
+shell.  In general, you should just get this set up as part of
 your shell init scripts, as described earlier.
 
 # Setting up and using `utop`
