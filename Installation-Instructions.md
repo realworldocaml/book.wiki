@@ -437,6 +437,7 @@ Then add the rest of the configuration to `.emacs.d/init.el`
 
 Vim users can use the built-in style, and
 [ocaml-annot](http://github.com/avsm/ocaml-annot) may also be useful.
+For a more richly-featured setup, see the section on Merlin below.
 
 ## Eclipse
 
