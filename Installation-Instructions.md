@@ -337,7 +337,7 @@ earlier emacsen.
 
 `tuareg` is the most commonly used mode for editing OCaml code in
 emacs.  You can download it
-[here](https://forge.ocamlcore.org/projects/tuareg/).  You should
+[here](https://github.com/ocaml/tuareg).  You should
 download it and untar it into some subdirectory of your home
 directory.
 
