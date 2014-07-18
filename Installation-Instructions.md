@@ -59,9 +59,9 @@ $ sudo port install opam
 Ubuntu has have a PPA (Personal Package Archive) that you can use for installing OPAM as a binary package.
 
 ```shell
-$ add-apt-repository ppa:avsm/ppa
-$ apt-get update
-$ apt-get install curl build-essential m4 ocaml opam
+$ sudo add-apt-repository ppa:avsm/ppa
+$ sudo apt-get update
+$ sudo apt-get install curl build-essential m4 ocaml opam
 ```
 
 ### Ubuntu 14.04 
