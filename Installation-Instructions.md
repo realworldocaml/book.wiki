@@ -69,7 +69,7 @@ $ apt-get install curl build-essential m4 ocaml opam
 14.04 comes with recent versions of ocaml and opam. No PPA needed.
 
 ```shell
-$ apt-get install curl build-essential m4 zlib1g-dev libssl-dev ocaml ocaml-native-compilers opam
+$ sudo apt-get install curl build-essential m4 zlib1g-dev libssl-dev ocaml ocaml-native-compilers opam
 ```
 
 ## Debian Linux
