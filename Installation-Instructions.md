@@ -141,7 +141,7 @@ a source installation.
 If the binary packages aren't available for your system, you'll need
 to install the latest OPAM release from source.  You can follow the
 online [quick install
-guide](http://opam.ocaml.org/doc/Quick_Install.html).
+guide](http://opam.ocaml.org/doc/Install.html).
 
 # Configuring OPAM
 
