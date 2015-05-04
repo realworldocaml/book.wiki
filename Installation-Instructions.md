@@ -82,7 +82,7 @@ OPAM is available from the AUR (Arch User Repository).  You can
 install OPAM using `yaourt`:
 
 ```shell
-$ sudo yaourt -S opam
+$ yaourt -S opam
 ```
 
 Or directly using `pacman`.
