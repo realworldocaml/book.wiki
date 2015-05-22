@@ -531,7 +531,7 @@ As a one-time step after installation, index the documentation in
 Vim's help system:
 
 ```vim
-:execute "helptags " . substitute(system('opam config var share'), '\n$', '', '''') . "/ocamlmerlin/vim/doc"
+:execute "helptags " . substitute(system('opam config var share'), '\n$', '', '''') . "/merlin/vim/doc"
 ```
 
 Some highlights of the functionality this enables:
