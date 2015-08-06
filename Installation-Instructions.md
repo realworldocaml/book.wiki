@@ -380,8 +380,8 @@ snippet to your `.emacs` file.
 	      "/../../share/emacs/site-lisp") load-path)
 ;; Automatically load utop.el
 (autoload 'utop "utop" "Toplevel for OCaml" t)
-(autoload 'utop-setup-ocaml-buffer "utop" "Toplevel for OCaml" t)
-(add-hook 'tuareg-mode-hook 'utop-setup-ocaml-buffer)
+(autoload 'utop-minor-mode "utop" "Minor mode for utop" t)
+(add-hook 'tuareg-mode-hook 'utop-minor-mode)
 ```
 
 Once this successfully loads in Emacs, you can run `utop` by doing
