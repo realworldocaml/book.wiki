@@ -64,12 +64,12 @@ $ sudo apt-get update
 $ sudo apt-get install curl build-essential m4 ocaml opam
 ```
 
-### Ubuntu 14.04 
+### Without using PPA
 
-14.04 comes with recent versions of ocaml and opam. No PPA needed.
+If you don't want to use the PPA, Ubuntu 14.04 and later come with somewhat recent versions of OCaml and OPAM. (As of 16 Oct 2015, Ubuntu has OCaml 4.01.0, released 12 Sep 2013.)
 
 ```shell
-$ sudo apt-get install curl build-essential m4 zlib1g-dev libssl-dev ocaml ocaml-native-compilers opam
+$ sudo apt-get install m4 ocaml-native-compilers camlp4-extra opam
 ```
 
 ## Debian Linux
