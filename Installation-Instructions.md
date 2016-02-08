@@ -570,7 +570,7 @@ PKG core_extended
 EXT nonrec
 ```
 
-See the Merlin README for complete details of the file format.
+See [the Merlin README](https://github.com/the-lambda-church/merlin/blob/master/README.md#merlin-project) for complete details of the file format.
 
 ### ocp-indent
 
