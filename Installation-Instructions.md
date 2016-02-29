@@ -303,7 +303,7 @@ the following lines.
 #thread;;
 #camlp4o;;
 #require "core.top";;
-#require "core.syntax";;
+#require "ppx_jane";;
 ```
 
 For `utop` only you could get away with just the last two lines, but
