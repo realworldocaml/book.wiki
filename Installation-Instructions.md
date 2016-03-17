@@ -88,10 +88,23 @@ $ yaourt -S opam
 Or directly using `pacman`.
 
 ```shell
-$ sudo pacman -S base-devel
-$ wget https://aur.archlinux.org/packages/op/opam/opam.tar.gz
-$ tar -xvf opam.tar.gz && cd opam
-$ makepkg
+$ sudo pacman -S base-devel git
+### Install aur/gringo
+$ sudo pacman -S bison re2c scons
+$ git clone https://aur.archlinux.org/gringo.git
+$ cd gringo && makepkg
+$ sudo pacman -U gringo-<version>.pkg.tar.xz
+### Install aur/clasp
+$ cd ../ && git clone https://aur.archlinux.org/clasp.git
+$ cd clasp && makepkg
+$ sudo pacman -U clasp-<version>.pkg.tar.xz
+### Install aur/aspcud
+$ cd ../ && git clone https://aur.archlinux.org/aspcud.git
+$ cd aspcud && makepkg
+$ sudo pacman -U aspcud-<version>.pkg.tar.xz
+### Install aur/opam
+$ cd ../ && git clone https://aur.archlinux.org/opam.git
+$ cd opam && makepkg
 $ sudo pacman -U opam-<version>.pkg.tar.xz
 ```
 
