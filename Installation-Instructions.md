@@ -606,7 +606,7 @@ override tuareg-mode's indentation:
 
 ```scheme
 (setq opam-share (substring (shell-command-to-string "opam config var share") 0 -1))
-(load-file (concat opam-share "/typerex/ocp-indent/ocp-indent.el"))
+(require 'ocp-indent)
 ```
 
 #### Vim
