@@ -79,10 +79,10 @@ Debian's OCaml packages aren't yet at 4.01.0, and so you will need to compile it
 ## Arch Linux
 
 OPAM is available from the AUR (Arch User Repository).  You can
-install OPAM using `yaourt`:
+install OPAM using `pacaur`:
 
 ```shell
-$ yaourt -S opam
+$ pacaur -S opam
 ```
 
 Or directly using `pacman`.
