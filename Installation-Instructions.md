@@ -74,7 +74,11 @@ $ sudo apt-get install m4 ocaml-native-compilers camlp4-extra opam
 
 ## Debian Linux
 
-Debian's OCaml packages aren't yet at 4.01.0, and so you will need to compile it from sources.  If you are using the `unstable` (`sid`) stream, then OPAM will be available.  On Wheezy, you need to compile OPAM from source (see the instructions below).
+Debian 8 "jessie" and later has recent enough versions of OCaml (4.01.0+) and OPAM (1.2.0+).
+```shell
+$ sudo apt-get update
+$ sudo apt-get install m4 ocaml-native-compilers camlp4-extra opam
+```
 
 ## Arch Linux
 
