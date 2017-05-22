@@ -112,6 +112,13 @@ $ cd opam && makepkg
 $ sudo pacman -U opam-<version>.pkg.tar.xz
 ```
 
+## FreeBSD
+
+OPAM is available in the default repository:
+```shell
+$ sudo pkg install ocaml-opam
+```
+
 ## Building from source
 
 On platforms not listed above, you'll need to install OPAM from
