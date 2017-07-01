@@ -56,7 +56,7 @@ $ sudo port install opam
 
 ## Ubuntu Linux
 
-Ubuntu has have a PPA (Personal Package Archive) that you can use for installing OPAM as a binary package.
+Ubuntu has a PPA (Personal Package Archive) that you can use for installing OPAM as a binary package.
 
 ```shell
 $ sudo add-apt-repository ppa:avsm/ppa
