@@ -343,7 +343,7 @@ should open the `Core.Std` module by default, which you can do by
 appending the following to the end of your `.ocamlinit`.
 
 ```ocaml
-open Core
+open Core.Std
 ```
 
 When you run `utop` with these initialization rules, it should start
